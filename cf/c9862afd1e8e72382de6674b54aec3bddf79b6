@@ -1,0 +1,19 @@
+src/wifidog-ng.c
+  s_d1d66e8a45942b::t_9585f574d49673 198
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "cfc9862afd1e8e72382de6674b54aec3bddf79b6",
+  "prompts": {},
+  "sessions": {
+    "s_d1d66e8a45942b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a620-ae0b-70f1-8278-ed3771abe1f4",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "GL.iNet-Xinfa.Deng <xinfa.deng@gl-inet.com>"
+    }
+  }
+}
